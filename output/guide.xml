@@ -312,14 +312,6 @@
     <display-name lang="pt">Bis</display-name>
     <icon src="https://assets.meuguia.tv/logos/msh.png"/>
   </channel>
-  <programme start="20261227111500 -0300" stop="20261227123000 -0300" channel="grd.meuguia.tv">
-    <title lang="pt">Esporte Espetacular</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227152000 -0300" channel="grd.meuguia.tv">
-    <title lang="pt">Temperatura Máxima: Batman</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
   <programme start="20261227152000 -0300" stop="20261227163000 -0300" channel="grd.meuguia.tv">
     <title lang="pt">Em Família com Eliana</title>
     <category lang="pt">Variedades/Diversos</category>
@@ -1388,18 +1380,6 @@
     <title lang="pt">Programa Silvio Santos com Patrícia Abravanel</title>
     <category lang="pt">Variedades/Diversos</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227121500 -0300" channel="rec.meuguia.tv">
-    <title lang="pt">Record Teen - Pica Pau</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227121500 -0300" stop="20261227141500 -0300" channel="rec.meuguia.tv">
-    <title lang="pt">Record Teen - Todo Mundo Odeia o Chris</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227141500 -0300" stop="20261227161500 -0300" channel="rec.meuguia.tv">
-    <title lang="pt">Cine Maior Especial: Gravidade</title>
-    <category lang="pt">Filme/Suspense</category>
-  </programme>
   <programme start="20261227161500 -0300" stop="20261227190000 -0300" channel="rec.meuguia.tv">
     <title lang="pt">Acerte ou Caia</title>
     <category lang="pt">Variedades/Game Show</category>
@@ -1983,18 +1963,6 @@
   <programme start="20270103230000 -0300" stop="20270104004500 -0300" channel="rec.meuguia.tv">
     <title lang="pt">Cine Record Especial</title>
     <category lang="pt">Variedades/Cinema</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="ban.meuguia.tv">
-    <title lang="pt">Viva Sorte</title>
-    <category lang="pt">Variedades/Televendas</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="ban.meuguia.tv">
-    <title lang="pt">Fittipaldi Especial 80 Anos</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227160000 -0300" channel="ban.meuguia.tv">
-    <title lang="pt">Show do Esporte</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227173000 -0300" channel="ban.meuguia.tv">
     <title lang="pt">Domingo no Cinema: Missão Quase Impossível</title>
@@ -2632,30 +2600,6 @@
     <title lang="pt">Estação Cinema: O Doador de Memórias</title>
     <category lang="pt">Filme/Drama</category>
   </programme>
-  <programme start="20261227100000 -0300" stop="20261227114500 -0300" channel="rtv.meuguia.tv">
-    <title lang="pt">Igreja Universal do Reino de Deus</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227114500 -0300" stop="20261227115500 -0300" channel="rtv.meuguia.tv">
-    <title lang="pt">Educação Na TV - Apeoesp</title>
-    <category lang="pt">Variedades/Educativo</category>
-  </programme>
-  <programme start="20261227115500 -0300" stop="20261227120000 -0300" channel="rtv.meuguia.tv">
-    <title lang="pt">A Hora Do Zap</title>
-    <category lang="pt">Variedades/Humor</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="rtv.meuguia.tv">
-    <title lang="pt">Ultrafarma</title>
-    <category lang="pt">Variedades/Televendas</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227150000 -0300" channel="rtv.meuguia.tv">
-    <title lang="pt">A Hora Do Zap</title>
-    <category lang="pt">Variedades/Humor</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227153000 -0300" channel="rtv.meuguia.tv">
-    <title lang="pt">Show de Prêmios Hadassa</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
   <programme start="20261227153000 -0300" stop="20261227180000 -0300" channel="rtv.meuguia.tv">
     <title lang="pt">A Hora Do Zap</title>
     <category lang="pt">Variedades/Humor</category>
@@ -3211,26 +3155,6 @@
   <programme start="20270103233000 -0300" stop="20270104001500 -0300" channel="rtv.meuguia.tv">
     <title lang="pt">O Melhor de Tudo</title>
     <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="cul.meuguia.tv">
-    <title lang="pt">Boas Práticas</title>
-    <category lang="pt">Variedades/Educativo</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227133000 -0300" channel="cul.meuguia.tv">
-    <title lang="pt">Bem Brasil</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="cul.meuguia.tv">
-    <title lang="pt">Mundo da Lua</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227153000 -0300" channel="cul.meuguia.tv">
-    <title lang="pt">Prelúdio 2026</title>
-    <category lang="pt">Séries/Musical</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227163000 -0300" channel="cul.meuguia.tv">
-    <title lang="pt">Cultura.doc: Nydia Licia - O Espetáculo Continua</title>
-    <category lang="pt">Documentário/Biografia</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227170000 -0300" channel="cul.meuguia.tv">
     <title lang="pt">Pelos Rios: Amazônia</title>
@@ -4860,50 +4784,6 @@
     <title lang="pt">Óperas</title>
     <category lang="pt">Espetáculo/Ópera</category>
   </programme>
-  <programme start="20261227111500 -0300" stop="20261227112800 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Júlio e Verne - Os Irmãos Gemiais</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227112800 -0300" stop="20261227114100 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Júlio e Verne - Os Irmãos Gemiais</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227114100 -0300" stop="20261227115400 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Iuri &amp; Udi</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227115400 -0300" stop="20261227120700 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Iuri &amp; Udi</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227120700 -0300" stop="20261227123000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Heroínas Negras Brasileiras</title>
-    <category lang="pt">Documentário/Biografia</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Cozinha Amazônia</title>
-    <category lang="pt">Variedades/Culinária</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Xodó de Cozinha</title>
-    <category lang="pt">Variedades/Culinária</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Duelo de Guitarras</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Estações</title>
-    <category lang="pt">Variedades/Cultural</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Meu Pedaço Do Brasil</title>
-    <category lang="pt">Variedades/Turismo</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="ted.meuguia.tv">
-    <title lang="pt">Brasil Esportes</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
   <programme start="20261227160000 -0300" stop="20261227173000 -0300" channel="ted.meuguia.tv">
     <title lang="pt">Sessão de Cinema: Grão</title>
     <category lang="pt">Filme/Drama</category>
@@ -6436,26 +6316,6 @@
     <title lang="pt">Sem Censura</title>
     <category lang="pt">Variedades/Debate</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="gaz.meuguia.tv">
-    <title lang="pt">Gazeta Autos</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="gaz.meuguia.tv">
-    <title lang="pt">Gazeta Imóveis</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227140000 -0300" channel="gaz.meuguia.tv">
-    <title lang="pt">MOTO1000GP</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227150000 -0300" channel="gaz.meuguia.tv">
-    <title lang="pt">Gazeta Autos</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="gaz.meuguia.tv">
-    <title lang="pt">Tastemade Brasil</title>
-    <category lang="pt">Variedades/Culinária</category>
-  </programme>
   <programme start="20261227160000 -0300" stop="20261227200000 -0300" channel="gaz.meuguia.tv">
     <title lang="pt">O Melhor do Mulheres</title>
     <category lang="pt">Variedades/Revista Feminina</category>
@@ -6843,34 +6703,6 @@
   <programme start="20270103230000 -0300" stop="20270104000000 -0300" channel="gaz.meuguia.tv">
     <title lang="pt">Gazeta Shopping</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227113000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">Momento Motor</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227120000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">O Brasil que dá Gosto</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">Record News Investigação</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227133000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">Record News Repórter</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">Doc Record News</title>
-    <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227153000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">Retrospectiva dos Famosos</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227163000 -0300" channel="rcn.meuguia.tv">
-    <title lang="pt">Doc Investigação</title>
-    <category lang="pt">Séries/Documentário</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227173000 -0300" channel="rcn.meuguia.tv">
     <title lang="pt">Ressoar</title>
@@ -7728,14 +7560,6 @@
     <title lang="pt">Domingo Espetacular</title>
     <category lang="pt">Variedades/Diversos</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227130000 -0300" channel="c21.meuguia.tv">
-    <title lang="pt">Igreja Universal do Reino de Deus</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227150000 -0300" channel="c21.meuguia.tv">
-    <title lang="pt">Igreja Universal do Reino de Deus</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
   <programme start="20261227150000 -0300" stop="20261227170000 -0300" channel="c21.meuguia.tv">
     <title lang="pt">Igreja Universal do Reino de Deus</title>
     <category lang="pt">Variedades/Religião</category>
@@ -8142,22 +7966,6 @@
   </programme>
   <programme start="20270103230000 -0300" stop="20270104010000 -0300" channel="c21.meuguia.tv">
     <title lang="pt">Igreja Universal do Reino de Deus</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="vda.meuguia.tv">
-    <title lang="pt">Santa Missa - Direto da Catedral da Sé /SP</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="vda.meuguia.tv">
-    <title lang="pt">Novena Maria Passa à Frente</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="vda.meuguia.tv">
-    <title lang="pt">Novena dos Filhos e Filhas de São José</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227143000 -0300" channel="vda.meuguia.tv">
-    <title lang="pt">Redevida Evangeliza</title>
     <category lang="pt">Variedades/Religião</category>
   </programme>
   <programme start="20261227143000 -0300" stop="20261227164000 -0300" channel="vda.meuguia.tv">
@@ -9352,30 +9160,6 @@
     <title lang="pt">Terço Bizantino</title>
     <category lang="pt">Variedades/Religião</category>
   </programme>
-  <programme start="20261227090000 -0300" stop="20261227120000 -0300" channel="tap.meuguia.tv">
-    <title lang="pt">Terra da Padroeira</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="tap.meuguia.tv">
-    <title lang="pt">Missa de Aparecida - Santuário Nacional</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227140000 -0300" channel="tap.meuguia.tv">
-    <title lang="pt">Sabor de Vida - Melhores Receitas da Semana</title>
-    <category lang="pt">Variedades/Culinária</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="tap.meuguia.tv">
-    <title lang="pt">Retratos Femininos</title>
-    <category lang="pt">Variedades/Religião</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="tap.meuguia.tv">
-    <title lang="pt">Explica Essa</title>
-    <category lang="pt">Variedades/Ciência</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="tap.meuguia.tv">
-    <title lang="pt">Prosa Brasil</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
   <programme start="20261227160000 -0300" stop="20261227170000 -0300" channel="tap.meuguia.tv">
     <title lang="pt">Cine Família: Congo Santo</title>
     <category lang="pt">Filme/Documentário</category>
@@ -10224,34 +10008,6 @@
     <title lang="pt">Medalhão.com</title>
     <category lang="pt">Variedades/Televendas</category>
   </programme>
-  <programme start="20261227103000 -0300" stop="20261227120000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">Globo Rural</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">Jornal GloboNews - Edição Do Meio-Dia - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227140000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">Globo Repórter</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227142000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227142000 -0300" stop="20261227150000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">Pequenas Empresas Grandes Negócios</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">Jornal GloboNews - Edição Das 15h - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227160000 -0300" stop="20261227163000 -0300" channel="gln.meuguia.tv">
-    <title lang="pt">GloboNews Especial</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
   <programme start="20261227163000 -0300" stop="20261227170000 -0300" channel="gln.meuguia.tv">
     <title lang="pt">GloboNews Especial</title>
     <category lang="pt">Jornalismo/Informativo</category>
@@ -10591,34 +10347,6 @@
   <programme start="20270103200000 -0300" stop="20270104000000 -0300" channel="gln.meuguia.tv">
     <title lang="pt">Programação GloboNews</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">Fareed Zakaria GPS</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">Fareed Zakaria Special</title>
-    <category lang="pt">Variedades/Ciência</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">World Sport</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">Inside Africa</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">African Voices Playmakers</title>
-    <category lang="pt">Variedades/Comportamento</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">Artisans</title>
-    <category lang="pt">Documentário/Cultural</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="cnn.meuguia.tv">
-    <title lang="pt">CNN Newsroom Sunday</title>
-    <category lang="pt">Jornalismo/Informativo</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227170000 -0300" channel="cnn.meuguia.tv">
     <title lang="pt">CNN Newsroom Sunday</title>
@@ -11539,42 +11267,6 @@
   <programme start="20270103234500 -0300" stop="20270104000000 -0300" channel="cnn.meuguia.tv">
     <title lang="pt">Marketplace Asia</title>
     <category lang="pt">Documentário/Economia</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227113000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">BBC News</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227120000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">China's Greatest Treasures</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">BBC News</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">TBA</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">BBC News</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">Talking Business</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227153000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">BBC News</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227160000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">Focus on Africa</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227160000 -0300" stop="20261227163000 -0300" channel="bbc.meuguia.tv">
-    <title lang="pt">BBC News</title>
-    <category lang="pt">Jornalismo/Informativo</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227170000 -0300" channel="bbc.meuguia.tv">
     <title lang="pt">TBA</title>
@@ -12824,14 +12516,6 @@
     <title lang="pt">BBC Sport</title>
     <category lang="pt">Variedades/Diversos</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227133000 -0300" channel="new.meuguia.tv">
-    <title lang="pt">Fim de Semana Bandnews</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="new.meuguia.tv">
-    <title lang="pt">Seus Filhos</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
   <programme start="20261227140000 -0300" stop="20261227180000 -0300" channel="new.meuguia.tv">
     <title lang="pt">Fim de Semana Bandnews</title>
     <category lang="pt">Jornalismo/Informativo</category>
@@ -13567,38 +13251,6 @@
   <programme start="20270103233000 -0300" stop="20270104000000 -0300" channel="new.meuguia.tv">
     <title lang="pt">BandNews DOCs</title>
     <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261227090000 -0300" stop="20261227120000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">Bloomberg This Weekend</title>
-    <category lang="pt">Documentário/Economia</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">The Mishal Husain Show: Tucker Carlson</title>
-    <category lang="pt">Variedades/Entrevista</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">The David Rubenstein Show, Peer to Peer Conversations</title>
-    <category lang="pt">Variedades/Entrevista</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">Best of Bloomberg Women, Money &amp; Power Event 2026</title>
-    <category lang="pt">Documentário/Economia</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">Bloomberg Chief Future Officer: Kate Gulliver</title>
-    <category lang="pt">Documentário/Economia</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227150000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">Bloomberg Wall Street Week</title>
-    <category lang="pt">Variedades/Debate</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227153000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">The David Rubenstein Show, Peer to Peer Conversations</title>
-    <category lang="pt">Variedades/Entrevista</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227160000 -0300" channel="bit.meuguia.tv">
-    <title lang="pt">Bloomberg Next Africa</title>
-    <category lang="pt">Documentário/Economia</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227170000 -0300" channel="bit.meuguia.tv">
     <title lang="pt">Post Credits: Kayvon Thibodeaux</title>
@@ -14487,46 +14139,6 @@
   <programme start="20270103220000 -0300" stop="20270104000000 -0300" channel="bit.meuguia.tv">
     <title lang="pt">Bloomberg: The China Show</title>
     <category lang="pt">Documentário/Economia</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">ZonaDocu: Cuando Cae La Noche En París</title>
-    <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">Enfoque Europa</title>
-    <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">Fuerza Latina</title>
-    <category lang="pt">Documentário/Comportamento</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">Cómo Te Afecta?</title>
-    <category lang="pt">Variedades/Debate</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">Euromaxx</title>
-    <category lang="pt">Variedades/Cultural</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227141500 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">DW Analiza</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227141500 -0300" stop="20261227150000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">ZonaDocu: Una Iglesia Sin Racismo?</title>
-    <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227153000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">Hecho En Alemania</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227160000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">Enlaces</title>
-    <category lang="pt">Variedades/Ciência</category>
-  </programme>
-  <programme start="20261227160000 -0300" stop="20261227163000 -0300" channel="dwl.meuguia.tv">
-    <title lang="pt">ZonaDocu: Rumbo a Escocia - Un Cambio de Vida Radical</title>
-    <category lang="pt">Documentário/Diversos</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227170000 -0300" channel="dwl.meuguia.tv">
     <title lang="pt">Eco Latinoamérica</title>
@@ -15960,30 +15572,6 @@
     <title lang="pt">Enfoque Europa</title>
     <category lang="pt">Documentário/Diversos</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227113000 -0300" channel="spo.meuguia.tv">
-    <title lang="pt">VT - Bragantino x Fluminense</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227120000 -0300" channel="spo.meuguia.tv">
-    <title lang="pt">VT - Santos x Botafogo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="spo.meuguia.tv">
-    <title lang="pt">VT - Flamengo x Chapecoense</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="spo.meuguia.tv">
-    <title lang="pt">VT - Palmeiras x Coritiba</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="spo.meuguia.tv">
-    <title lang="pt">VT - Bahia x Flamengo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227153000 -0300" channel="spo.meuguia.tv">
-    <title lang="pt">sportv News - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
   <programme start="20261227153000 -0300" stop="20261227180000 -0300" channel="spo.meuguia.tv">
     <title lang="pt">Jogo das Celebridades - Ao Vivo</title>
     <category lang="pt">Esporte/Futebol</category>
@@ -16760,22 +16348,6 @@
     <title lang="pt">Jogo das Estrelas</title>
     <category lang="pt">Esporte/Futebol</category>
   </programme>
-  <programme start="20261227103000 -0300" stop="20261227130000 -0300" channel="sp2.meuguia.tv">
-    <title lang="pt">NBB: Cruzeiro x Botafogo - Ao Vivo</title>
-    <category lang="pt">Esporte/Basquete</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="sp2.meuguia.tv">
-    <title lang="pt">Hortência e Paula</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="sp2.meuguia.tv">
-    <title lang="pt">Hortência e Paula</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="sp2.meuguia.tv">
-    <title lang="pt">Hortência e Paula</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
   <programme start="20261227143000 -0300" stop="20261227180000 -0300" channel="sp2.meuguia.tv">
     <title lang="pt">NFL: Carolina Panthers x Pittsburgh Steelers - Ao Vivo</title>
     <category lang="pt">Esporte/Futebol Americano</category>
@@ -17119,22 +16691,6 @@
   <programme start="20270103223000 -0300" stop="20270104013000 -0300" channel="sp2.meuguia.tv">
     <title lang="pt">Programação sportv 2</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227111000 -0300" stop="20261227130000 -0300" channel="sp3.meuguia.tv">
-    <title lang="pt">Surfe - Melhores Momentos - Etapa de Portugal</title>
-    <category lang="pt">Esporte/Surfe</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227142000 -0300" channel="sp3.meuguia.tv">
-    <title lang="pt">Surfe - Melhores Momentos - Etapa de Portugal</title>
-    <category lang="pt">Esporte/Surfe</category>
-  </programme>
-  <programme start="20261227142000 -0300" stop="20261227145000 -0300" channel="sp3.meuguia.tv">
-    <title lang="pt">A Onda</title>
-    <category lang="pt">Documentário/Esportivo</category>
-  </programme>
-  <programme start="20261227145000 -0300" stop="20261227152000 -0300" channel="sp3.meuguia.tv">
-    <title lang="pt">A Onda</title>
-    <category lang="pt">Documentário/Esportivo</category>
   </programme>
   <programme start="20261227152000 -0300" stop="20261227171500 -0300" channel="sp3.meuguia.tv">
     <title lang="pt">Diamond League - 12ª Etapa - Lausanne, Suiça</title>
@@ -17499,22 +17055,6 @@
   <programme start="20270103193500 -0300" stop="20270104032000 -0300" channel="sp3.meuguia.tv">
     <title lang="pt">Ginástica Rítmica - Finais - Frankfurt, Alemanha</title>
     <category lang="pt">Esporte/Ginástica Rítmica</category>
-  </programme>
-  <programme start="20261227105000 -0300" stop="20261227130000 -0300" channel="esp.meuguia.tv">
-    <title lang="pt">Coventry City x Chelsea - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227132000 -0300" channel="esp.meuguia.tv">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227132000 -0300" stop="20261227153000 -0300" channel="esp.meuguia.tv">
-    <title lang="pt">Manchester United x Nottingham Forest - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227160000 -0300" channel="esp.meuguia.tv">
-    <title lang="pt">Clássicos ESPN</title>
-    <category lang="pt">Esporte/Diversos</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227180000 -0300" channel="esp.meuguia.tv">
     <title lang="pt">VT - Hull City x Liverpool</title>
@@ -18056,26 +17596,6 @@
     <title lang="pt">Sportscenter</title>
     <category lang="pt">Jornalismo/Esportivo</category>
   </programme>
-  <programme start="20261227105000 -0300" stop="20261227130000 -0300" channel="es2.meuguia.tv">
-    <title lang="pt">NBB: Corinthians x União Corinthians - Ao Vivo</title>
-    <category lang="pt">Esporte/Basquete</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="es2.meuguia.tv">
-    <title lang="pt">NBA Action</title>
-    <category lang="pt">Esporte/Basquete</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="es2.meuguia.tv">
-    <title lang="pt">F1: The Inside Line</title>
-    <category lang="pt">Esporte/Automobilismo</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="es2.meuguia.tv">
-    <title lang="pt">Clássicos ESPN</title>
-    <category lang="pt">Esporte/Diversos</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="es2.meuguia.tv">
-    <title lang="pt">Sportscenter Abre o Jogo: NFL - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
   <programme start="20261227150000 -0300" stop="20261227180000 -0300" channel="es2.meuguia.tv">
     <title lang="pt">NFL: Cleveland Browns x Baltimore Ravens - Ao Vivo</title>
     <category lang="pt">Esporte/Futebol Americano</category>
@@ -18583,14 +18103,6 @@
   <programme start="20270103233000 -0300" stop="20270104003000 -0300" channel="es2.meuguia.tv">
     <title lang="pt">Clássicos ESPN</title>
     <category lang="pt">Esporte/Diversos</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="es3.meuguia.tv">
-    <title lang="pt">Hipismo: Chi Geneva</title>
-    <category lang="pt">Esporte/Hipismo</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227143000 -0300" channel="es3.meuguia.tv">
-    <title lang="pt">VT - NBA: Indiana Pacers x Utah Jazz</title>
-    <category lang="pt">Esporte/Basquete</category>
   </programme>
   <programme start="20261227143000 -0300" stop="20261227170000 -0300" channel="es3.meuguia.tv">
     <title lang="pt">VT - NBA: Detroit Pistons x Chicago Bulls</title>
@@ -19132,22 +18644,6 @@
     <title lang="pt">VT - Tênis: United Cup: Canadá x Itália</title>
     <category lang="pt">Esporte/Tênis</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227120000 -0300" channel="es4.meuguia.tv">
-    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
-    <category lang="pt">Documentário/Esportivo</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227125500 -0300" channel="es4.meuguia.tv">
-    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
-    <category lang="pt">Documentário/Esportivo</category>
-  </programme>
-  <programme start="20261227125500 -0300" stop="20261227150000 -0300" channel="es4.meuguia.tv">
-    <title lang="pt">Al-Nassr x Al-Wasl - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="es4.meuguia.tv">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol Americano</category>
-  </programme>
   <programme start="20261227160000 -0300" stop="20261227170000 -0300" channel="es4.meuguia.tv">
     <title lang="pt">NFL Redzone - Ao Vivo</title>
     <category lang="pt">Esporte/Futebol Americano</category>
@@ -19636,22 +19132,6 @@
     <title lang="pt">VT - Parma x Napoli</title>
     <category lang="pt">Esporte/Futebol</category>
   </programme>
-  <programme start="20261227090000 -0300" stop="20261227113000 -0300" channel="es5.meuguia.tv">
-    <title lang="pt">VT - Futebol Americano Universitário: Minnesota x UCF</title>
-    <category lang="pt">Esporte/Futebol Americano</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227133000 -0300" channel="es5.meuguia.tv">
-    <title lang="pt">VT - Sheffield United x Middlesbrough</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227153000 -0300" channel="es5.meuguia.tv">
-    <title lang="pt">VT - Blackburn Rovers x Birmingham</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227163000 -0300" channel="es5.meuguia.tv">
-    <title lang="pt">Ecos do Tênis 2026</title>
-    <category lang="pt">Esporte/Tênis</category>
-  </programme>
   <programme start="20261227163000 -0300" stop="20261227173000 -0300" channel="es5.meuguia.tv">
     <title lang="pt">ESPN FIlmes: Saban</title>
     <category lang="pt">Documentário/Esportivo</category>
@@ -20083,26 +19563,6 @@
   <programme start="20270103230000 -0300" stop="20270104010000 -0300" channel="es5.meuguia.tv">
     <title lang="pt">VT - Brighton &amp; Hove Albion x Manchester United</title>
     <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227100000 -0300" stop="20261227114500 -0300" channel="bsp.meuguia.tv">
-    <title lang="pt">LA Open: Duplas Masculinas: Final - VT</title>
-    <category lang="pt">Esporte/Tênis</category>
-  </programme>
-  <programme start="20261227114500 -0300" stop="20261227120000 -0300" channel="bsp.meuguia.tv">
-    <title lang="pt">Vila Bandsports</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="bsp.meuguia.tv">
-    <title lang="pt">Vibe: Volta de Ilhabela 90 km</title>
-    <category lang="pt">Esporte/Diversos</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227150000 -0300" channel="bsp.meuguia.tv">
-    <title lang="pt">Copa do Brasil de Futsal: Joinville x Minas - VT</title>
-    <category lang="pt">Esporte/Futebol de Salão</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227160000 -0300" channel="bsp.meuguia.tv">
-    <title lang="pt">Destaques do WST World Snooker Tour</title>
-    <category lang="pt">Esporte/Bilhar</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227170000 -0300" channel="bsp.meuguia.tv">
     <title lang="pt">Destaques do WST World Snooker Tour</title>
@@ -20804,14 +20264,6 @@
     <title lang="pt">PBR Brasil: Etapa Barretos-SP: Final - VT</title>
     <category lang="pt">Esporte/Rodeio</category>
   </programme>
-  <programme start="20261227100000 -0300" stop="20261227120500 -0300" channel="135.meuguia.tv">
-    <title lang="pt">Finais - Zagreb, Croácia</title>
-    <category lang="pt">Esporte/Luta</category>
-  </programme>
-  <programme start="20261227120500 -0300" stop="20261227150500 -0300" channel="135.meuguia.tv">
-    <title lang="pt">Kings Championship</title>
-    <category lang="pt">Esporte/Luta</category>
-  </programme>
   <programme start="20261227150500 -0300" stop="20261227181500 -0300" channel="135.meuguia.tv">
     <title lang="pt">Oktagon 99</title>
     <category lang="pt">Esporte/Luta</category>
@@ -21143,46 +20595,6 @@
   <programme start="20270103235000 -0300" stop="20270104015000 -0300" channel="135.meuguia.tv">
     <title lang="pt">Finais - Zagreb, Croácia</title>
     <category lang="pt">Esporte/Luta</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227113000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Palmeiras x Grêmio</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227120000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Bragantino x Flamengo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227130000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Santos x Atlético-MG</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227133000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - São Paulo x Cruzeiro</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Coritiba x Fluminense</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Vasco x Botafogo</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Chapecoense x Vitória</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227153000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Flamengo x Santos</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227160000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Atlético-MG x Athletico-PR</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261227160000 -0300" stop="20261227163000 -0300" channel="121.meuguia.tv">
-    <title lang="pt">VT - Bahia x Palmeiras</title>
-    <category lang="pt">Esporte/Futebol</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227170000 -0300" channel="121.meuguia.tv">
     <title lang="pt">VT - Mirassol x Bragantino</title>
@@ -22347,46 +21759,6 @@
   <programme start="20270103230000 -0300" stop="20270104000000 -0300" channel="121.meuguia.tv">
     <title lang="pt">Giro Da Rodada - Brasileirão - 11ª Rodada</title>
     <category lang="pt">Jornalismo/Esportivo</category>
-  </programme>
-  <programme start="20261227112100 -0300" stop="20261227114800 -0300" channel="off.meuguia.tv">
-    <title lang="pt">7 Cumes</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227114800 -0300" stop="20261227121300 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Ninguém Me Domina</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227121300 -0300" stop="20261227124100 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Ninguém Me Domina</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227124100 -0300" stop="20261227131000 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Kaiak</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227131000 -0300" stop="20261227133800 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Kaiak</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227133800 -0300" stop="20261227140500 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Ventos Do Mediterrâneo</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227140500 -0300" stop="20261227143100 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Skate Em Partes</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227143100 -0300" stop="20261227152900 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Aventura Em Foco</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227152900 -0300" stop="20261227155800 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Guató: Uma Remada No Tempo</title>
-    <category lang="pt">Séries/Aventura</category>
-  </programme>
-  <programme start="20261227155800 -0300" stop="20261227162500 -0300" channel="off.meuguia.tv">
-    <title lang="pt">Guató: Uma Remada No Tempo</title>
-    <category lang="pt">Séries/Aventura</category>
   </programme>
   <programme start="20261227162500 -0300" stop="20261227165300 -0300" channel="off.meuguia.tv">
     <title lang="pt">Brava Mente</title>
@@ -23836,18 +23208,6 @@
     <title lang="pt">Guató: Uma Remada No Tempo</title>
     <category lang="pt">Séries/Aventura</category>
   </programme>
-  <programme start="20261227100400 -0300" stop="20261227114400 -0300" channel="hbo.meuguia.tv">
-    <title lang="pt">Resident Evil</title>
-    <category lang="pt">Filme/Terror</category>
-  </programme>
-  <programme start="20261227114400 -0300" stop="20261227135900 -0300" channel="hbo.meuguia.tv">
-    <title lang="pt">Da Magia à Sedução: Feitiço de Amor</title>
-    <category lang="pt">Filme/Romance</category>
-  </programme>
-  <programme start="20261227135900 -0300" stop="20261227155500 -0300" channel="hbo.meuguia.tv">
-    <title lang="pt">Supergirl</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
   <programme start="20261227155500 -0300" stop="20261227181600 -0300" channel="hbo.meuguia.tv">
     <title lang="pt">Maldição da Múmia</title>
     <category lang="pt">Filme/Terror</category>
@@ -24200,18 +23560,6 @@
     <title lang="pt">Programação HBO</title>
     <category lang="pt">Variedades/Diversos</category>
   </programme>
-  <programme start="20261227101000 -0300" stop="20261227120500 -0300" channel="hb2.meuguia.tv">
-    <title lang="pt">Premonição 6: Laços de Sangue</title>
-    <category lang="pt">Filme/Terror</category>
-  </programme>
-  <programme start="20261227120500 -0300" stop="20261227141900 -0300" channel="hb2.meuguia.tv">
-    <title lang="pt">Shazam! Fúria dos Deuses</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227141900 -0300" stop="20261227160500 -0300" channel="hb2.meuguia.tv">
-    <title lang="pt">Pai em Tempo Integral</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
   <programme start="20261227160500 -0300" stop="20261227182600 -0300" channel="hb2.meuguia.tv">
     <title lang="pt">O Morro dos Ventos Uivantes</title>
     <category lang="pt">Filme/Romance</category>
@@ -24535,18 +23883,6 @@
   <programme start="20270103220000 -0300" stop="20270104020000 -0300" channel="hb2.meuguia.tv">
     <title lang="pt">Programação HBO</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227103800 -0300" stop="20261227120800 -0300" channel="hfa.meuguia.tv">
-    <title lang="pt">As Múmias e o Anel Perdido</title>
-    <category lang="pt">Filme/Animação</category>
-  </programme>
-  <programme start="20261227120800 -0300" stop="20261227133700 -0300" channel="hfa.meuguia.tv">
-    <title lang="pt">O Bicho Vai Pegar 4</title>
-    <category lang="pt">Filme/Infantil</category>
-  </programme>
-  <programme start="20261227133700 -0300" stop="20261227151200 -0300" channel="hfa.meuguia.tv">
-    <title lang="pt">Pedro Coelho</title>
-    <category lang="pt">Filme/Animação</category>
   </programme>
   <programme start="20261227151200 -0300" stop="20261227164800 -0300" channel="hfa.meuguia.tv">
     <title lang="pt">Meu Malvado Favorito</title>
@@ -25012,18 +24348,6 @@
     <title lang="pt">Liga da Justiça</title>
     <category lang="pt">Filme/Ação</category>
   </programme>
-  <programme start="20261227101100 -0300" stop="20261227122000 -0300" channel="hpl.meuguia.tv">
-    <title lang="pt">Jurassic World - O Mundo dos Dinossauros</title>
-    <category lang="pt">Filme/Aventura</category>
-  </programme>
-  <programme start="20261227122000 -0300" stop="20261227135600 -0300" channel="hpl.meuguia.tv">
-    <title lang="pt">Entrevista com o Demônio</title>
-    <category lang="pt">Filme/Terror</category>
-  </programme>
-  <programme start="20261227135600 -0300" stop="20261227155500 -0300" channel="hpl.meuguia.tv">
-    <title lang="pt">No Limite do Amanhã</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
   <programme start="20261227155500 -0300" stop="20261227174300 -0300" channel="hpl.meuguia.tv">
     <title lang="pt">Olho Por Olho</title>
     <category lang="pt">Filme/Terror</category>
@@ -25387,22 +24711,6 @@
   <programme start="20270103235500 -0300" stop="20270104022000 -0300" channel="hpl.meuguia.tv">
     <title lang="pt">Matrix</title>
     <category lang="pt">Filme/Ficção</category>
-  </programme>
-  <programme start="20261227111000 -0300" stop="20261227122200 -0300" channel="hfe.meuguia.tv">
-    <title lang="pt">Game of Thrones</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227122200 -0300" stop="20261227132700 -0300" channel="hfe.meuguia.tv">
-    <title lang="pt">Game of Thrones</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227132700 -0300" stop="20261227143500 -0300" channel="hfe.meuguia.tv">
-    <title lang="pt">Game of Thrones</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227143500 -0300" stop="20261227154100 -0300" channel="hfe.meuguia.tv">
-    <title lang="pt">Game of Thrones</title>
-    <category lang="pt">Séries/Drama</category>
   </programme>
   <programme start="20261227154100 -0300" stop="20261227163900 -0300" channel="hfe.meuguia.tv">
     <title lang="pt">Game of Thrones</title>
@@ -25979,38 +25287,6 @@
   <programme start="20270103230200 -0300" stop="20270104000200 -0300" channel="hfe.meuguia.tv">
     <title lang="pt">A Idade Dourada</title>
     <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227112200 -0300" stop="20261227114700 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227114700 -0300" stop="20261227121000 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227121000 -0300" stop="20261227123500 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227123500 -0300" stop="20261227130100 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227130100 -0300" stop="20261227132600 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227132600 -0300" stop="20261227135100 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227135100 -0300" stop="20261227141700 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227141700 -0300" stop="20261227162500 -0300" channel="tnt.meuguia.tv">
-    <title lang="pt">Esposa de Mentirinha</title>
-    <category lang="pt">Filme/Comédia</category>
   </programme>
   <programme start="20261227162500 -0300" stop="20261227180800 -0300" channel="tnt.meuguia.tv">
     <title lang="pt">Como se Fosse a Primeira Vez</title>
@@ -26760,18 +26036,6 @@
     <title lang="pt">Golpe Baixo</title>
     <category lang="pt">Filme/Comédia</category>
   </programme>
-  <programme start="20261227111800 -0300" stop="20261227124100 -0300" channel="tcm.meuguia.tv">
-    <title lang="pt">Caça Explosiva</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227124100 -0300" stop="20261227144700 -0300" channel="tcm.meuguia.tv">
-    <title lang="pt">Operação Corvo</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227144700 -0300" stop="20261227162300 -0300" channel="tcm.meuguia.tv">
-    <title lang="pt">Convidado Vitalício</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
   <programme start="20261227162300 -0300" stop="20261227183700 -0300" channel="tcm.meuguia.tv">
     <title lang="pt">O Espião Que Foi Para O Norte</title>
     <category lang="pt">Filme/Ação</category>
@@ -27219,18 +26483,6 @@
   <programme start="20270103220000 -0300" stop="20270104000000 -0300" channel="tcm.meuguia.tv">
     <title lang="pt">Zona Desmilitarizada</title>
     <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227111100 -0300" stop="20261227115900 -0300" channel="spa.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227115900 -0300" stop="20261227140600 -0300" channel="spa.meuguia.tv">
-    <title lang="pt">O Especialista</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227140600 -0300" stop="20261227161900 -0300" channel="spa.meuguia.tv">
-    <title lang="pt">O Demolidor</title>
-    <category lang="pt">Filme/Ficção</category>
   </programme>
   <programme start="20261227161900 -0300" stop="20261227175600 -0300" channel="spa.meuguia.tv">
     <title lang="pt">Stallone Cobra</title>
@@ -27892,14 +27144,6 @@
     <title lang="pt">Premonição 4</title>
     <category lang="pt">Filme/Terror</category>
   </programme>
-  <programme start="20261227110000 -0300" stop="20261227130000 -0300" channel="mpx.meuguia.tv">
-    <title lang="pt">Sing 2</title>
-    <category lang="pt">Filme/Animação</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227151000 -0300" channel="mpx.meuguia.tv">
-    <title lang="pt">A Saga Crepúsculo: Amanhecer - Parte 1</title>
-    <category lang="pt">Filme/Romance</category>
-  </programme>
   <programme start="20261227151000 -0300" stop="20261227172000 -0300" channel="mpx.meuguia.tv">
     <title lang="pt">Rota De Fuga (2013)</title>
     <category lang="pt">Filme/Ação</category>
@@ -28267,14 +27511,6 @@
   <programme start="20270103234000 -0300" stop="20270104015000 -0300" channel="mpx.meuguia.tv">
     <title lang="pt">47 Ronins</title>
     <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227103000 -0300" stop="20261227124500 -0300" channel="mgm.meuguia.tv">
-    <title lang="pt">Crepúsculo</title>
-    <category lang="pt">Filme/Romance</category>
-  </programme>
-  <programme start="20261227124500 -0300" stop="20261227150500 -0300" channel="mgm.meuguia.tv">
-    <title lang="pt">A Saga Crepúsculo: Lua Nova</title>
-    <category lang="pt">Filme/Drama</category>
   </programme>
   <programme start="20261227150500 -0300" stop="20261227171500 -0300" channel="mgm.meuguia.tv">
     <title lang="pt">A Saga Crepúsculo: Eclipse</title>
@@ -28814,30 +28050,6 @@
   </programme>
   <programme start="20270103234000 -0300" stop="20270104020000 -0300" channel="mgm.meuguia.tv">
     <title lang="pt">Luta pela Fé - A História do Padre Stu</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
-  <programme start="20261227104500 -0300" stop="20261227113100 -0300" channel="cbr.meuguia.tv">
-    <title lang="pt">Homens Sem Lei: Sérgio Gordinho</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227113100 -0300" stop="20261227114000 -0300" channel="cbr.meuguia.tv">
-    <title lang="pt">Noturnas: Elaine Parker</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227114000 -0300" stop="20261227131600 -0300" channel="cbr.meuguia.tv">
-    <title lang="pt">Cine Holliúdy</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227131600 -0300" stop="20261227132000 -0300" channel="cbr.meuguia.tv">
-    <title lang="pt">Pílulas Espelho</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227132000 -0300" stop="20261227145500 -0300" channel="cbr.meuguia.tv">
-    <title lang="pt">Três Verões</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
-  <programme start="20261227145500 -0300" stop="20261227163000 -0300" channel="cbr.meuguia.tv">
-    <title lang="pt">Pérola</title>
     <category lang="pt">Filme/Drama</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227182500 -0300" channel="cbr.meuguia.tv">
@@ -29676,14 +28888,6 @@
     <title lang="pt">Veja Esta Canção</title>
     <category lang="pt">Filme/Drama</category>
   </programme>
-  <programme start="20261227112200 -0300" stop="20261227133500 -0300" channel="mnx.meuguia.tv">
-    <title lang="pt">Mulher-maravilha</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227133500 -0300" stop="20261227155600 -0300" channel="mnx.meuguia.tv">
-    <title lang="pt">Aquaman</title>
-    <category lang="pt">Filme/Aventura</category>
-  </programme>
   <programme start="20261227155600 -0300" stop="20261227180300 -0300" channel="mnx.meuguia.tv">
     <title lang="pt">Homem-Aranha 2</title>
     <category lang="pt">Filme/Aventura</category>
@@ -30144,22 +29348,6 @@
     <title lang="pt">Sniper Americano</title>
     <category lang="pt">Filme/Ação</category>
   </programme>
-  <programme start="20261227093000 -0300" stop="20261227113500 -0300" channel="tc1.meuguia.tv">
-    <title lang="pt">Invasão Zumbi 2: Península</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227113500 -0300" stop="20261227131000 -0300" channel="tc1.meuguia.tv">
-    <title lang="pt">A Viagem Encantada</title>
-    <category lang="pt">Filme/Animação</category>
-  </programme>
-  <programme start="20261227131000 -0300" stop="20261227131500 -0300" channel="tc1.meuguia.tv">
-    <title lang="pt">Preview No Premium</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227131500 -0300" stop="20261227151500 -0300" channel="tc1.meuguia.tv">
-    <title lang="pt">Sirât</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
   <programme start="20261227151500 -0300" stop="20261227174000 -0300" channel="tc1.meuguia.tv">
     <title lang="pt">A Divisão</title>
     <category lang="pt">Filme/Ação</category>
@@ -30552,18 +29740,6 @@
     <title lang="pt">Jurassic World: Domínio</title>
     <category lang="pt">Filme/Aventura</category>
   </programme>
-  <programme start="20261227093500 -0300" stop="20261227115500 -0300" channel="tc2.meuguia.tv">
-    <title lang="pt">Velozes &amp; Furiosos: Hobbs &amp; Shaw</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227115500 -0300" stop="20261227135000 -0300" channel="tc2.meuguia.tv">
-    <title lang="pt">Velozes E Furiosos: Desafio Em Tóquio</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227135000 -0300" stop="20261227160500 -0300" channel="tc2.meuguia.tv">
-    <title lang="pt">O Espião Que Sabia Demais</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
   <programme start="20261227160500 -0300" stop="20261227175500 -0300" channel="tc2.meuguia.tv">
     <title lang="pt">Plano de Aposentadoria</title>
     <category lang="pt">Filme/Ação</category>
@@ -30940,18 +30116,6 @@
     <title lang="pt">A Força Em Alerta</title>
     <category lang="pt">Filme/Ação</category>
   </programme>
-  <programme start="20261227105000 -0300" stop="20261227122500 -0300" channel="tc3.meuguia.tv">
-    <title lang="pt">Confia - Sonho De Cria</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227122500 -0300" stop="20261227142000 -0300" channel="tc3.meuguia.tv">
-    <title lang="pt">Brilho Eterno De Uma Mente Sem Lembranças</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
-  <programme start="20261227142000 -0300" stop="20261227161500 -0300" channel="tc3.meuguia.tv">
-    <title lang="pt">Eu Só Posso Imaginar</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
   <programme start="20261227161500 -0300" stop="20261227180000 -0300" channel="tc3.meuguia.tv">
     <title lang="pt">Quatro Vidas De Um Cachorro</title>
     <category lang="pt">Filme/Aventura</category>
@@ -31327,18 +30491,6 @@
   <programme start="20270103220000 -0300" stop="20270104012000 -0300" channel="tc3.meuguia.tv">
     <title lang="pt">Titanic</title>
     <category lang="pt">Filme/Drama</category>
-  </programme>
-  <programme start="20261227112000 -0300" stop="20261227130500 -0300" channel="tc4.meuguia.tv">
-    <title lang="pt">Armadilhas do Passado</title>
-    <category lang="pt">Filme/Suspense</category>
-  </programme>
-  <programme start="20261227130500 -0300" stop="20261227144500 -0300" channel="tc4.meuguia.tv">
-    <title lang="pt">Depois do Apocalipse</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227144500 -0300" stop="20261227163000 -0300" channel="tc4.meuguia.tv">
-    <title lang="pt">Policial Em Apuros 2</title>
-    <category lang="pt">Filme/Comédia</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227182000 -0300" channel="tc4.meuguia.tv">
     <title lang="pt">Como Treinar o Seu Dragão 3</title>
@@ -31724,18 +30876,6 @@
     <title lang="pt">Velozes E Furiosos (2001)</title>
     <category lang="pt">Filme/Ação</category>
   </programme>
-  <programme start="20261227112000 -0300" stop="20261227125000 -0300" channel="tc5.meuguia.tv">
-    <title lang="pt">Rafiki</title>
-    <category lang="pt">Filme/Drama</category>
-  </programme>
-  <programme start="20261227125000 -0300" stop="20261227143000 -0300" channel="tc5.meuguia.tv">
-    <title lang="pt">Jardim Dos Girassóis</title>
-    <category lang="pt">Filme/Suspense</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227160500 -0300" channel="tc5.meuguia.tv">
-    <title lang="pt">Armado Até os Dentes</title>
-    <category lang="pt">Filme/Western</category>
-  </programme>
   <programme start="20261227160500 -0300" stop="20261227175500 -0300" channel="tc5.meuguia.tv">
     <title lang="pt">O Auto Da Compadecida</title>
     <category lang="pt">Filme/Comédia</category>
@@ -32119,18 +31259,6 @@
   <programme start="20270103233500 -0300" stop="20270104014500 -0300" channel="tc5.meuguia.tv">
     <title lang="pt">Retrato de Uma Jovem em Chamas</title>
     <category lang="pt">Filme/Romance</category>
-  </programme>
-  <programme start="20261227094000 -0300" stop="20261227113000 -0300" channel="tc6.meuguia.tv">
-    <title lang="pt">A Morte Lhe Cai Bem</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227131500 -0300" channel="tc6.meuguia.tv">
-    <title lang="pt">Desapega!</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227131500 -0300" stop="20261227144500 -0300" channel="tc6.meuguia.tv">
-    <title lang="pt">Madagascar 2: A Grande Escapada</title>
-    <category lang="pt">Filme/Animação</category>
   </programme>
   <programme start="20261227144500 -0300" stop="20261227164000 -0300" channel="tc6.meuguia.tv">
     <title lang="pt">Uma Ladra Sem Limites</title>
@@ -32571,30 +31699,6 @@
   <programme start="20270103235000 -0300" stop="20270104012000 -0300" channel="tc6.meuguia.tv">
     <title lang="pt">Alvin E Os Esquilos 3</title>
     <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227115500 -0300" channel="axn.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227115500 -0300" stop="20261227125000 -0300" channel="axn.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227125000 -0300" stop="20261227134500 -0300" channel="axn.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227134500 -0300" stop="20261227144000 -0300" channel="axn.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227144000 -0300" stop="20261227153000 -0300" channel="axn.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227162000 -0300" channel="axn.meuguia.tv">
-    <title lang="pt">C.S.I. Miami</title>
-    <category lang="pt">Séries/Policial</category>
   </programme>
   <programme start="20261227162000 -0300" stop="20261227171000 -0300" channel="axn.meuguia.tv">
     <title lang="pt">C.S.I. Miami</title>
@@ -33412,18 +32516,6 @@
     <title lang="pt">S.W.A.T.</title>
     <category lang="pt">Séries/Ação</category>
   </programme>
-  <programme start="20261227095500 -0300" stop="20261227114500 -0300" channel="set.meuguia.tv">
-    <title lang="pt">Especial: Do Sony Channel, Com Amor - Bem Vindo à Selva</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227114500 -0300" stop="20261227134500 -0300" channel="set.meuguia.tv">
-    <title lang="pt">Especial: Do Sony Channel, Com Amor - Esposa de Mentirinha</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227134500 -0300" stop="20261227161500 -0300" channel="set.meuguia.tv">
-    <title lang="pt">Especial: Do Sony Channel, Com Amor - Independence Day</title>
-    <category lang="pt">Filme/Ficção</category>
-  </programme>
   <programme start="20261227161500 -0300" stop="20261227182000 -0300" channel="set.meuguia.tv">
     <title lang="pt">Especial: Do Sony Channel, Com Amor - O Dia Depois De Amanhã</title>
     <category lang="pt">Filme/Ação</category>
@@ -34071,38 +33163,6 @@
   <programme start="20270103225500 -0300" stop="20270104011500 -0300" channel="set.meuguia.tv">
     <title lang="pt">Especial: Do Sony Channel, Com Amor - O Ataque</title>
     <category lang="pt">Filme/Ação</category>
-  </programme>
-  <programme start="20261227112300 -0300" stop="20261227114900 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">Two and a Half Men</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227114900 -0300" stop="20261227121300 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">The Big Bang Theory</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227121300 -0300" stop="20261227123700 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">The Big Bang Theory</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227123700 -0300" stop="20261227130000 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">The Big Bang Theory</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227132300 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">The Big Bang Theory</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227132300 -0300" stop="20261227134700 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">The Big Bang Theory</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227134700 -0300" stop="20261227141000 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">The Big Bang Theory</title>
-    <category lang="pt">Séries/Comédia</category>
-  </programme>
-  <programme start="20261227141000 -0300" stop="20261227155000 -0300" channel="wbt.meuguia.tv">
-    <title lang="pt">Kung Fu Panda</title>
-    <category lang="pt">Filme/Animação</category>
   </programme>
   <programme start="20261227155000 -0300" stop="20261227172900 -0300" channel="wbt.meuguia.tv">
     <title lang="pt">Kung Fu Panda 2</title>
@@ -35364,34 +34424,6 @@
     <title lang="pt">Férias Frustradas</title>
     <category lang="pt">Filme/Comédia</category>
   </programme>
-  <programme start="20261227104000 -0300" stop="20261227113000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227122000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227122000 -0300" stop="20261227131000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227131000 -0300" stop="20261227140000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227145000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227145000 -0300" stop="20261227154000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261227154000 -0300" stop="20261227163000 -0300" channel="usa.meuguia.tv">
-    <title lang="pt">Law &amp; Order: Organized Crime</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
   <programme start="20261227163000 -0300" stop="20261227172000 -0300" channel="usa.meuguia.tv">
     <title lang="pt">Law &amp; Order: Organized Crime</title>
     <category lang="pt">Séries/Drama</category>
@@ -36191,30 +35223,6 @@
   <programme start="20270103230000 -0300" stop="20270104000000 -0300" channel="usa.meuguia.tv">
     <title lang="pt">Sede De Justiça</title>
     <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227111500 -0300" stop="20261227120300 -0300" channel="tbs.meuguia.tv">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227120300 -0300" stop="20261227125100 -0300" channel="tbs.meuguia.tv">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227125100 -0300" stop="20261227133900 -0300" channel="tbs.meuguia.tv">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227133900 -0300" stop="20261227142700 -0300" channel="tbs.meuguia.tv">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227142700 -0300" stop="20261227151500 -0300" channel="tbs.meuguia.tv">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227151500 -0300" stop="20261227160300 -0300" channel="tbs.meuguia.tv">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
   </programme>
   <programme start="20261227160300 -0300" stop="20261227165100 -0300" channel="tbs.meuguia.tv">
     <title lang="pt">Será Isso Amor?</title>
@@ -37071,30 +36079,6 @@
   <programme start="20270103231900 -0300" stop="20270104000800 -0300" channel="tbs.meuguia.tv">
     <title lang="pt">Iludida</title>
     <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227110300 -0300" stop="20261227115100 -0300" channel="tns.meuguia.tv">
-    <title lang="pt">The Mentalist</title>
-    <category lang="pt">Séries/Suspense</category>
-  </programme>
-  <programme start="20261227115100 -0300" stop="20261227124100 -0300" channel="tns.meuguia.tv">
-    <title lang="pt">The Mentalist</title>
-    <category lang="pt">Séries/Suspense</category>
-  </programme>
-  <programme start="20261227124100 -0300" stop="20261227133200 -0300" channel="tns.meuguia.tv">
-    <title lang="pt">The Mentalist</title>
-    <category lang="pt">Séries/Suspense</category>
-  </programme>
-  <programme start="20261227133200 -0300" stop="20261227142200 -0300" channel="tns.meuguia.tv">
-    <title lang="pt">The Mentalist</title>
-    <category lang="pt">Séries/Suspense</category>
-  </programme>
-  <programme start="20261227142200 -0300" stop="20261227151000 -0300" channel="tns.meuguia.tv">
-    <title lang="pt">The Mentalist</title>
-    <category lang="pt">Séries/Suspense</category>
-  </programme>
-  <programme start="20261227151000 -0300" stop="20261227155900 -0300" channel="tns.meuguia.tv">
-    <title lang="pt">The Mentalist</title>
-    <category lang="pt">Séries/Suspense</category>
   </programme>
   <programme start="20261227155900 -0300" stop="20261227165200 -0300" channel="tns.meuguia.tv">
     <title lang="pt">The Mentalist</title>
@@ -38028,18 +37012,6 @@
     <title lang="pt">The Mentalist</title>
     <category lang="pt">Séries/Suspense</category>
   </programme>
-  <programme start="20261227104500 -0300" stop="20261227122000 -0300" channel="anx.meuguia.tv">
-    <title lang="pt">Obsessão: Perseguida Pelo Meu Amante</title>
-    <category lang="pt">Variedades/Cinema</category>
-  </programme>
-  <programme start="20261227122000 -0300" stop="20261227135500 -0300" channel="anx.meuguia.tv">
-    <title lang="pt">A Vingança Do Marido</title>
-    <category lang="pt">Filme/Suspense</category>
-  </programme>
-  <programme start="20261227135500 -0300" stop="20261227153000 -0300" channel="anx.meuguia.tv">
-    <title lang="pt">A Viúva Implacável</title>
-    <category lang="pt">Filme/Suspense</category>
-  </programme>
   <programme start="20261227153000 -0300" stop="20261227170500 -0300" channel="anx.meuguia.tv">
     <title lang="pt">Complô Para Matar Minha Mãe</title>
     <category lang="pt">Filme/Suspense</category>
@@ -38491,46 +37463,6 @@
   <programme start="20270103233500 -0300" stop="20270104011000 -0300" channel="anx.meuguia.tv">
     <title lang="pt">Amigas Para Sempre</title>
     <category lang="pt">Filme/Drama</category>
-  </programme>
-  <programme start="20261227112500 -0300" stop="20261227115000 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227115000 -0300" stop="20261227121500 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227121500 -0300" stop="20261227124000 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227124000 -0300" stop="20261227130500 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227130500 -0300" stop="20261227133000 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227135500 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227135500 -0300" stop="20261227142000 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227142000 -0300" stop="20261227144500 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227144500 -0300" stop="20261227151000 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227151000 -0300" stop="20261227160000 -0300" channel="mdo.meuguia.tv">
-    <title lang="pt">Casos Arquivados</title>
-    <category lang="pt">Séries/Investigação</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227165000 -0300" channel="mdo.meuguia.tv">
     <title lang="pt">Acusado: Culpado Ou Inocente?</title>
@@ -39596,22 +38528,6 @@
     <title lang="pt">Condenadas À Morte</title>
     <category lang="pt">Séries/Policial</category>
   </programme>
-  <programme start="20261227100000 -0300" stop="20261227113500 -0300" channel="hal.meuguia.tv">
-    <title lang="pt">Nosso Mural de Natal</title>
-    <category lang="pt">Filme/Romance</category>
-  </programme>
-  <programme start="20261227113500 -0300" stop="20261227131000 -0300" channel="hal.meuguia.tv">
-    <title lang="pt">Namorados do Natal Passado</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227131000 -0300" stop="20261227144500 -0300" channel="hal.meuguia.tv">
-    <title lang="pt">Onde você está, Natal?</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227144500 -0300" stop="20261227161500 -0300" channel="hal.meuguia.tv">
-    <title lang="pt">Um Natal Perfeito</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
   <programme start="20261227161500 -0300" stop="20261227175000 -0300" channel="hal.meuguia.tv">
     <title lang="pt">Sugarplum: A Especialista em Natal</title>
     <category lang="pt">Filme/Comédia</category>
@@ -39987,34 +38903,6 @@
   <programme start="20270103224500 -0300" stop="20270104024500 -0300" channel="hal.meuguia.tv">
     <title lang="pt">Mistletoe Murders</title>
     <category lang="pt">Séries/Drama</category>
-  </programme>
-  <programme start="20261227104200 -0300" stop="20261227112900 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Patrulheiros da Natureza</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227112900 -0300" stop="20261227121500 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Patrulheiros da Natureza</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227121500 -0300" stop="20261227130100 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Costa Rica Selvagem</title>
-    <category lang="pt">Documentário/Meio Ambiente</category>
-  </programme>
-  <programme start="20261227130100 -0300" stop="20261227134700 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Força-Tarefa Animal</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227134700 -0300" stop="20261227143300 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Alerta: Ursos Intrusos</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227143300 -0300" stop="20261227151900 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Alerta: Ursos Intrusos</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227151900 -0300" stop="20261227160500 -0300" channel="apl.meuguia.tv">
-    <title lang="pt">Alerta: Ursos Intrusos</title>
-    <category lang="pt">Séries/Documentário</category>
   </programme>
   <programme start="20261227160500 -0300" stop="20261227165100 -0300" channel="apl.meuguia.tv">
     <title lang="pt">Alasca: A Última Fronteira</title>
@@ -40972,18 +39860,6 @@
     <title lang="pt">Veterinários do Texas</title>
     <category lang="pt">Séries/Reality Show</category>
   </programme>
-  <programme start="20261227105500 -0300" stop="20261227115500 -0300" channel="bra.meuguia.tv">
-    <title lang="pt">Vox Luminis: Purcell: A Rainha Das Fadas</title>
-    <category lang="pt">Espetáculo/Ópera</category>
-  </programme>
-  <programme start="20261227115500 -0300" stop="20261227140000 -0300" channel="bra.meuguia.tv">
-    <title lang="pt">Vox Luminis: Purcell: A Rainha Das Fadas</title>
-    <category lang="pt">Espetáculo/Ópera</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227154000 -0300" channel="bra.meuguia.tv">
-    <title lang="pt">Foyle´s War</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
   <programme start="20261227154000 -0300" stop="20261227172500 -0300" channel="bra.meuguia.tv">
     <title lang="pt">Harry e Sally - Feitos um para o Outro</title>
     <category lang="pt">Filme/Comédia</category>
@@ -41464,18 +40340,6 @@
     <title lang="pt">O Nosso Segredo</title>
     <category lang="pt">Filme/Drama</category>
   </programme>
-  <programme start="20261227105500 -0300" stop="20261227120000 -0300" channel="eur.meuguia.tv">
-    <title lang="pt">Os Infectados</title>
-    <category lang="pt">Filme/Terror</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227135000 -0300" channel="eur.meuguia.tv">
-    <title lang="pt">Fúria</title>
-    <category lang="pt">Filme/Suspense</category>
-  </programme>
-  <programme start="20261227135000 -0300" stop="20261227160500 -0300" channel="eur.meuguia.tv">
-    <title lang="pt">Predadores</title>
-    <category lang="pt">Filme/Ação</category>
-  </programme>
   <programme start="20261227160500 -0300" stop="20261227174000 -0300" channel="eur.meuguia.tv">
     <title lang="pt">Vendida</title>
     <category lang="pt">Filme/Suspense</category>
@@ -41911,30 +40775,6 @@
   <programme start="20270103232000 -0300" stop="20270104010500 -0300" channel="eur.meuguia.tv">
     <title lang="pt">Tempestade de Gelo</title>
     <category lang="pt">Filme/Suspense</category>
-  </programme>
-  <programme start="20261227111200 -0300" stop="20261227120000 -0300" channel="dhd.meuguia.tv">
-    <title lang="pt">Nos Trilhos do Alasca</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227124800 -0300" channel="dhd.meuguia.tv">
-    <title lang="pt">Rota Perigosa</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227124800 -0300" stop="20261227133600 -0300" channel="dhd.meuguia.tv">
-    <title lang="pt">Destiladores: Mestre Destilador</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227133600 -0300" stop="20261227142400 -0300" channel="dhd.meuguia.tv">
-    <title lang="pt">Destiladores: Mestre Destilador</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227142400 -0300" stop="20261227151200 -0300" channel="dhd.meuguia.tv">
-    <title lang="pt">Garimpeiros de Ruínas: Melhores Negócios</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227151200 -0300" stop="20261227160000 -0300" channel="dhd.meuguia.tv">
-    <title lang="pt">Os Reis do Esgoto</title>
-    <category lang="pt">Documentário/Diversos</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227164800 -0300" channel="dhd.meuguia.tv">
     <title lang="pt">Polônia: A Última Fronteira</title>
@@ -42791,18 +41631,6 @@
   <programme start="20270103231200 -0300" stop="20270104000000 -0300" channel="dhd.meuguia.tv">
     <title lang="pt">Mistérios no Museu</title>
     <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227101700 -0300" stop="20261227120000 -0300" channel="dis.meuguia.tv">
-    <title lang="pt">Largados e Pelados: Campeões do Mundo</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227134000 -0300" channel="dis.meuguia.tv">
-    <title lang="pt">Largados e Pelados: Campeões do Mundo</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227134000 -0300" stop="20261227151900 -0300" channel="dis.meuguia.tv">
-    <title lang="pt">Largados e Pelados: Campeões do Mundo</title>
-    <category lang="pt">Séries/Reality Show</category>
   </programme>
   <programme start="20261227151900 -0300" stop="20261227165800 -0300" channel="dis.meuguia.tv">
     <title lang="pt">Largados e Pelados: Campeões do Mundo</title>
@@ -43708,30 +42536,6 @@
     <title lang="pt">Rumo ao Desconhecido</title>
     <category lang="pt">Séries/Reality Show</category>
   </programme>
-  <programme start="20261227111200 -0300" stop="20261227120000 -0300" channel="dsc.meuguia.tv">
-    <title lang="pt">Ases da Construção</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227124800 -0300" channel="dsc.meuguia.tv">
-    <title lang="pt">Códigos e Conspirações</title>
-    <category lang="pt">Séries/Investigação</category>
-  </programme>
-  <programme start="20261227124800 -0300" stop="20261227133600 -0300" channel="dsc.meuguia.tv">
-    <title lang="pt">Os Durões da História</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227133600 -0300" stop="20261227142400 -0300" channel="dsc.meuguia.tv">
-    <title lang="pt">Casos Médicos</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227142400 -0300" stop="20261227151200 -0300" channel="dsc.meuguia.tv">
-    <title lang="pt">Megaconstruções</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227151200 -0300" stop="20261227160000 -0300" channel="dsc.meuguia.tv">
-    <title lang="pt">Mistérios da Humanidade Com Megan Fox</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
   <programme start="20261227160000 -0300" stop="20261227164800 -0300" channel="dsc.meuguia.tv">
     <title lang="pt">Planeta Energia</title>
     <category lang="pt">Séries/Documentário</category>
@@ -44607,34 +43411,6 @@
   <programme start="20270103231200 -0300" stop="20270104000000 -0300" channel="dsc.meuguia.tv">
     <title lang="pt">Mentes Geniais</title>
     <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227111500 -0300" stop="20261227120000 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Pequena Grande Oficina</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227124500 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Joias Sobre Rodas</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227124500 -0300" stop="20261227133000 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Joias Sobre Rodas</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227141500 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Joias Sobre Rodas</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227141500 -0300" stop="20261227150000 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Joias Sobre Rodas</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227154500 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Te Devo Essa! Carros das Estrelas - México</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227154500 -0300" stop="20261227163000 -0300" channel="dtu.meuguia.tv">
-    <title lang="pt">Máquinas Muito Loucas</title>
-    <category lang="pt">Séries/Reality Show</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227171500 -0300" channel="dtu.meuguia.tv">
     <title lang="pt">Carros Únicos</title>
@@ -45619,54 +44395,6 @@
   <programme start="20270103231500 -0300" stop="20270104000000 -0300" channel="dtu.meuguia.tv">
     <title lang="pt">Joias Sobre Rodas</title>
     <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227111200 -0300" stop="20261227113600 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Paraísos Pelo Mundo: Praias</title>
-    <category lang="pt">Séries/Viagem</category>
-  </programme>
-  <programme start="20261227113600 -0300" stop="20261227122400 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">1000 Lugares para Conhecer Antes de Morrer</title>
-    <category lang="pt">Séries/Viagem</category>
-  </programme>
-  <programme start="20261227122400 -0300" stop="20261227124800 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Vende-se Pântano</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227124800 -0300" stop="20261227131200 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Casas de Férias Incríveis</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227131200 -0300" stop="20261227133600 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">O Hotel Ideal</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227133600 -0300" stop="20261227140000 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Sabores da América: Bacon</title>
-    <category lang="pt">Séries/Culinária</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227142400 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Fast Food Mania</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227142400 -0300" stop="20261227144800 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">7 Piscinas Incríveis</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227144800 -0300" stop="20261227151200 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Viciados em Viagens</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227151200 -0300" stop="20261227153600 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">7 Piscinas Incríveis</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227153600 -0300" stop="20261227160000 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Casa de Praia</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227160000 -0300" stop="20261227162400 -0300" channel="diw.meuguia.tv">
-    <title lang="pt">Sabores da América: Bacon</title>
-    <category lang="pt">Séries/Culinária</category>
   </programme>
   <programme start="20261227162400 -0300" stop="20261227164800 -0300" channel="diw.meuguia.tv">
     <title lang="pt">Buying Alaska</title>
@@ -47160,26 +45888,6 @@
     <title lang="pt">Sabores da América: Bacon</title>
     <category lang="pt">Séries/Culinária</category>
   </programme>
-  <programme start="20261227102500 -0300" stop="20261227122100 -0300" channel="hea.meuguia.tv">
-    <title lang="pt">Masterchef: Profissionais Brasil</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227122100 -0300" stop="20261227140000 -0300" channel="hea.meuguia.tv">
-    <title lang="pt">Pesadelo Na Cozinha</title>
-    <category lang="pt">Séries/Culinária</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227144900 -0300" channel="hea.meuguia.tv">
-    <title lang="pt">Pesadelo na Cozinha com Gordon Ramsay</title>
-    <category lang="pt">Séries/Culinária</category>
-  </programme>
-  <programme start="20261227144900 -0300" stop="20261227154000 -0300" channel="hea.meuguia.tv">
-    <title lang="pt">Reformar Para Vender Com Tarek E Heather</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227154000 -0300" stop="20261227163100 -0300" channel="hea.meuguia.tv">
-    <title lang="pt">Irmãos à Obra: Compra e Venda</title>
-    <category lang="pt">Séries/Comportamento</category>
-  </programme>
   <programme start="20261227163100 -0300" stop="20261227181100 -0300" channel="hea.meuguia.tv">
     <title lang="pt">Quilos Mortais: Como Eles Estão Agora?</title>
     <category lang="pt">Séries/Reality Show</category>
@@ -47955,30 +46663,6 @@
   <programme start="20270103234300 -0300" stop="20270104013400 -0300" channel="hea.meuguia.tv">
     <title lang="pt">Masterchef: Profissionais Brasil</title>
     <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227114500 -0300" channel="his.meuguia.tv">
-    <title lang="pt">O Melhor De... Trato Feito</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227114500 -0300" stop="20261227123000 -0300" channel="his.meuguia.tv">
-    <title lang="pt">Trato Feito</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227132000 -0300" channel="his.meuguia.tv">
-    <title lang="pt">Trato Feito</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227132000 -0300" stop="20261227141000 -0300" channel="his.meuguia.tv">
-    <title lang="pt">Trato Feito</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227141000 -0300" stop="20261227150000 -0300" channel="his.meuguia.tv">
-    <title lang="pt">Trato Feito</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227155000 -0300" channel="his.meuguia.tv">
-    <title lang="pt">Trato Feito: Pé Na Estrada</title>
-    <category lang="pt">Séries/Documentário</category>
   </programme>
   <programme start="20261227155000 -0300" stop="20261227172000 -0300" channel="his.meuguia.tv">
     <title lang="pt">Trato Feito: Pé Na Estrada</title>
@@ -48863,30 +47547,6 @@
   <programme start="20270103234500 -0300" stop="20270104003500 -0300" channel="his.meuguia.tv">
     <title lang="pt">Trato Feito</title>
     <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227111500 -0300" stop="20261227124300 -0300" channel="trv.meuguia.tv">
-    <title lang="pt">A Pequena Grande Família</title>
-    <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227124300 -0300" stop="20261227132700 -0300" channel="trv.meuguia.tv">
-    <title lang="pt">Filhinho da Mamãe</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227132700 -0300" stop="20261227141100 -0300" channel="trv.meuguia.tv">
-    <title lang="pt">Filhinho da Mamãe</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227141100 -0300" stop="20261227145500 -0300" channel="trv.meuguia.tv">
-    <title lang="pt">Filhinho da Mamãe</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227145500 -0300" stop="20261227153900 -0300" channel="trv.meuguia.tv">
-    <title lang="pt">Filhinho da Mamãe</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227153900 -0300" stop="20261227162300 -0300" channel="trv.meuguia.tv">
-    <title lang="pt">Amor No Caribe: Rumo Aos 90 Dias?</title>
-    <category lang="pt">Séries/Reality Show</category>
   </programme>
   <programme start="20261227162300 -0300" stop="20261227170700 -0300" channel="trv.meuguia.tv">
     <title lang="pt">90 Dias na Cama: Amor No Caribe</title>
@@ -49995,90 +48655,6 @@
   <programme start="20270103234100 -0300" stop="20270104002500 -0300" channel="trv.meuguia.tv">
     <title lang="pt">O Vestido Ideal</title>
     <category lang="pt">Séries/Reality Show</category>
-  </programme>
-  <programme start="20261227110300 -0300" stop="20261227123700 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Pedro Coelho 2: O Fugitivo</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261227123700 -0300" stop="20261227124800 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227124800 -0300" stop="20261227130000 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227131200 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227131200 -0300" stop="20261227132400 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227132400 -0300" stop="20261227133500 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227133500 -0300" stop="20261227134700 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227134700 -0300" stop="20261227135900 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227135900 -0300" stop="20261227141000 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227141000 -0300" stop="20261227142200 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227142200 -0300" stop="20261227143200 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227143200 -0300" stop="20261227144400 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Hora de Aventura: Missões Secundárias</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227144400 -0300" stop="20261227145600 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Hora de Aventura: Missões Secundárias</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227145600 -0300" stop="20261227150600 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Hora de Aventura: Missões Secundárias</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227150600 -0300" stop="20261227151800 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227151800 -0300" stop="20261227153000 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227154200 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227154200 -0300" stop="20261227155300 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227155300 -0300" stop="20261227160400 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227160400 -0300" stop="20261227161600 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227161600 -0300" stop="20261227162800 -0300" channel="car.meuguia.tv">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
   </programme>
   <programme start="20261227162800 -0300" stop="20261227163900 -0300" channel="car.meuguia.tv">
     <title lang="pt">Clarêncio, o Otimista</title>
@@ -53448,66 +52024,6 @@
     <title lang="pt">Ursos Sem Curso</title>
     <category lang="pt">Infantil/Desenho</category>
   </programme>
-  <programme start="20261227110700 -0300" stop="20261227112900 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227112900 -0300" stop="20261227115200 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227115200 -0300" stop="20261227121400 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227121400 -0300" stop="20261227123700 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227123700 -0300" stop="20261227130000 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227132400 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227132400 -0300" stop="20261227134600 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227134600 -0300" stop="20261227140900 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227140900 -0300" stop="20261227143200 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">As Aventuras Do Gato De Botas</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227143200 -0300" stop="20261227145500 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">As Aventuras Do Gato De Botas</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227145500 -0300" stop="20261227150700 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Alvinnn!!! E Os Esquilos</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227150700 -0300" stop="20261227151800 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Alvinnn!!! E Os Esquilos</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227151800 -0300" stop="20261227153000 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Alvinnn!!! E Os Esquilos</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227154100 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">Alvinnn!!! E Os Esquilos</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227154100 -0300" stop="20261227160400 -0300" channel="gob.meuguia.tv">
-    <title lang="pt">A Árvore Familiar Dos Croods</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
   <programme start="20261227160400 -0300" stop="20261227173400 -0300" channel="gob.meuguia.tv">
     <title lang="pt">Cine Gloob: Tarzan: A Evolução Da Lenda</title>
     <category lang="pt">Filme/Animação</category>
@@ -55335,82 +53851,6 @@
   <programme start="20270103200900 -0300" stop="20270104000900 -0300" channel="gob.meuguia.tv">
     <title lang="pt">Programação Gloob</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227112300 -0300" stop="20261227113400 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227113400 -0300" stop="20261227114600 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227114600 -0300" stop="20261227115700 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227115700 -0300" stop="20261227120800 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227120800 -0300" stop="20261227121900 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227121900 -0300" stop="20261227123000 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227124200 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227124200 -0300" stop="20261227125300 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Zouk a Bruxinha</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227125300 -0300" stop="20261227130400 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Zouk a Bruxinha</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227130400 -0300" stop="20261227132600 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Mermaid Magic</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227132600 -0300" stop="20261227133300 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Turma da Mônica</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227133300 -0300" stop="20261227134100 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Turma da Mônica</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227134100 -0300" stop="20261227134800 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Turma da Mônica</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227134800 -0300" stop="20261227135500 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Turma da Mônica</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227135500 -0300" stop="20261227141700 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Winx Club - A Magia Está de Volta</title>
-    <category lang="pt">Séries/Infantil</category>
-  </programme>
-  <programme start="20261227141700 -0300" stop="20261227142800 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Polly Pocket</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227142800 -0300" stop="20261227144000 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Polly Pocket</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227144000 -0300" stop="20261227145100 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Meio-irmãos, Meio-heróis</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227145100 -0300" stop="20261227150200 -0300" channel="dik.meuguia.tv">
-    <title lang="pt">Meio-irmãos, Meio-heróis</title>
-    <category lang="pt">Infantil/Desenho</category>
   </programme>
   <programme start="20261227150200 -0300" stop="20261227163800 -0300" channel="dik.meuguia.tv">
     <title lang="pt">Como Treinar O Seu Dragão</title>
@@ -58823,82 +57263,6 @@
   <programme start="20270103234900 -0300" stop="20270104000000 -0300" channel="dik.meuguia.tv">
     <title lang="pt">Agente Binky Ao Resgate!</title>
     <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227112000 -0300" stop="20261227113100 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">As Trapalhadas de Flapjack</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227113100 -0300" stop="20261227114100 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227114100 -0300" stop="20261227115100 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227115100 -0300" stop="20261227120200 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227120200 -0300" stop="20261227121200 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227121200 -0300" stop="20261227122400 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227122400 -0300" stop="20261227123500 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227123500 -0300" stop="20261227125500 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Scooby-Doo! Cadê Você?</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227125500 -0300" stop="20261227131800 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Scooby-Doo! Cadê Você?</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227131800 -0300" stop="20261227134000 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Scooby-Doo! Mistério S/A</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227134000 -0300" stop="20261227140300 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Scooby-Doo! Mistério S/A</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227140300 -0300" stop="20261227142900 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Manda Chuva</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227142900 -0300" stop="20261227145500 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Manda Chuva</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261227145500 -0300" stop="20261227152200 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Os Flintstones</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227152200 -0300" stop="20261227154800 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Os Flintstones</title>
-    <category lang="pt">Infantil/Animação</category>
-  </programme>
-  <programme start="20261227154800 -0300" stop="20261227155800 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227155800 -0300" stop="20261227160800 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227160800 -0300" stop="20261227162000 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261227162000 -0300" stop="20261227163000 -0300" channel="toc.meuguia.tv">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Infantil/Animação</category>
   </programme>
   <programme start="20261227163000 -0300" stop="20261227164200 -0300" channel="toc.meuguia.tv">
     <title lang="pt">Corrida Maluca</title>
@@ -62440,14 +60804,6 @@
     <title lang="pt">Baby Looney Tunes</title>
     <category lang="pt">Séries/Animação</category>
   </programme>
-  <programme start="20261227080000 -0300" stop="20261227120000 -0300" channel="bab.meuguia.tv">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227160000 -0300" channel="bab.meuguia.tv">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
   <programme start="20261227160000 -0300" stop="20261227200000 -0300" channel="bab.meuguia.tv">
     <title lang="pt">COMUNICADO IMPORTANTE</title>
     <category lang="pt">Variedades/Diversos</category>
@@ -62623,38 +60979,6 @@
   <programme start="20270103200000 -0300" stop="20270104000000 -0300" channel="bab.meuguia.tv">
     <title lang="pt">COMUNICADO IMPORTANTE</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227111500 -0300" stop="20261227120000 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Que Marravilha!</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227124000 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Cozinha Prática Com Rita Lobo</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227124000 -0300" stop="20261227131000 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Cozinha Prática Com Rita Lobo</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227131000 -0300" stop="20261227134100 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Diogo Na Cozinha</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227134100 -0300" stop="20261227140700 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Tempero De Família</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227140700 -0300" stop="20261227143600 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Tempero De Família</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227143600 -0300" stop="20261227151900 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Infiltrado Na Cozinha</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227151900 -0300" stop="20261227161200 -0300" channel="gnt.meuguia.tv">
-    <title lang="pt">Avisa Lá Que Eu Vou</title>
-    <category lang="pt">Séries/Diversos</category>
   </programme>
   <programme start="20261227161200 -0300" stop="20261227165700 -0300" channel="gnt.meuguia.tv">
     <title lang="pt">Dog House Brasil</title>
@@ -63543,38 +61867,6 @@
   <programme start="20270103224800 -0300" stop="20270104000400 -0300" channel="gnt.meuguia.tv">
     <title lang="pt">Angélica Ao Vivo</title>
     <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227111000 -0300" stop="20261227113800 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">Os Suburbanos</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227113800 -0300" stop="20261227120700 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">Os Suburbanos</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227120700 -0300" stop="20261227123800 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">A Vila</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227123800 -0300" stop="20261227130800 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">A Vila</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227130800 -0300" stop="20261227133900 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">A Vila</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227133900 -0300" stop="20261227142800 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">Vai Que Cola</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227142800 -0300" stop="20261227151700 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">Vai Que Cola</title>
-    <category lang="pt">Séries/Humor</category>
-  </programme>
-  <programme start="20261227151700 -0300" stop="20261227160500 -0300" channel="msw.meuguia.tv">
-    <title lang="pt">Vai Que Cola</title>
-    <category lang="pt">Séries/Humor</category>
   </programme>
   <programme start="20261227160500 -0300" stop="20261227165700 -0300" channel="msw.meuguia.tv">
     <title lang="pt">Vai Que Cola</title>
@@ -64836,30 +63128,6 @@
     <title lang="pt">Cine Hahaha: Desapega!</title>
     <category lang="pt">Filme/Comédia</category>
   </programme>
-  <programme start="20261227105400 -0300" stop="20261227113800 -0300" channel="viv.meuguia.tv">
-    <title lang="pt">Rock Story</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261227113800 -0300" stop="20261227122500 -0300" channel="viv.meuguia.tv">
-    <title lang="pt">Rock Story</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261227122500 -0300" stop="20261227131200 -0300" channel="viv.meuguia.tv">
-    <title lang="pt">Rock Story</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261227131200 -0300" stop="20261227135900 -0300" channel="viv.meuguia.tv">
-    <title lang="pt">Rock Story</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261227135900 -0300" stop="20261227145300 -0300" channel="viv.meuguia.tv">
-    <title lang="pt">Rock Story</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261227145300 -0300" stop="20261227155300 -0300" channel="viv.meuguia.tv">
-    <title lang="pt">Belíssima</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
   <programme start="20261227155300 -0300" stop="20261227165300 -0300" channel="viv.meuguia.tv">
     <title lang="pt">Belíssima</title>
     <category lang="pt">Variedades/Novela</category>
@@ -65711,50 +63979,6 @@
   <programme start="20270103233100 -0300" stop="20270104000900 -0300" channel="viv.meuguia.tv">
     <title lang="pt">A Força Do Querer</title>
     <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227113000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Todo Mundo É Filho De Santo</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227113000 -0300" stop="20261227120000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Brasil Da Paz</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227120000 -0300" stop="20261227123000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Àgbára Dúdú 2ª Temporada</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227123000 -0300" stop="20261227130000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Sementes Da Educação</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227130000 -0300" stop="20261227131500 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Giro Universidades</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227131500 -0300" stop="20261227133000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Ciência Para Todos</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Expresso Futuro</title>
-    <category lang="pt">Séries/Diversos</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227143000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Pequenas Empresas &amp; Grandes Negócios</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227143000 -0300" stop="20261227150000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Conexão</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
-  <programme start="20261227150000 -0300" stop="20261227153000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Da Nascente À Foz</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261227153000 -0300" stop="20261227160000 -0300" channel="fut.meuguia.tv">
-    <title lang="pt">Natureza Forte</title>
-    <category lang="pt">Séries/Documentário</category>
   </programme>
   <programme start="20261227160000 -0300" stop="20261227164500 -0300" channel="fut.meuguia.tv">
     <title lang="pt">Inside The Storm: Em Meio À Crise</title>
@@ -67423,30 +65647,6 @@
   <programme start="20270103205000 -0300" stop="20270104005000 -0300" channel="fut.meuguia.tv">
     <title lang="pt">Programação Futura</title>
     <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261227111000 -0300" stop="20261227120900 -0300" channel="msh.meuguia.tv">
-    <title lang="pt">Experimente</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227120900 -0300" stop="20261227130300 -0300" channel="msh.meuguia.tv">
-    <title lang="pt">Versões</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227130300 -0300" stop="20261227133000 -0300" channel="msh.meuguia.tv">
-    <title lang="pt">O Samba Me Criou</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227140700 -0300" channel="msh.meuguia.tv">
-    <title lang="pt">Dá Samba - A Fantástica História De Bira Presidente</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227140700 -0300" stop="20261227150300 -0300" channel="msh.meuguia.tv">
-    <title lang="pt">Jerry Lee Lewis: The Story Of Rock &amp; Roll</title>
-    <category lang="pt">Variedades/Musical</category>
-  </programme>
-  <programme start="20261227150300 -0300" stop="20261227152800 -0300" channel="msh.meuguia.tv">
-    <title lang="pt">Muse: Drones World Tour</title>
-    <category lang="pt">Variedades/Musical</category>
   </programme>
   <programme start="20261227152800 -0300" stop="20261227164200 -0300" channel="msh.meuguia.tv">
     <title lang="pt">Shawn Mendes: For Friends &amp; Family Only - A Live Concert Film</title>
